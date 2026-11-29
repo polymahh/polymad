@@ -6,6 +6,31 @@ import { StickyScroll } from "./ui/sticky-scroll-reveal";
 
 const workExperience = [
     {
+        title: "Im'enSe",
+        badge: "Product Engineer (Contract, Remote) - 2024-07 / Present",
+        description: (
+            <>
+                <p>I build web apps for workplace safety and operations: permits, risk assessments, journey planning and real-time lone-worker monitoring.</p>
+                <h3 className="my-4 font-semibold">What i did:</h3>
+                <ul className="list-disc pl-4 space-y-3">
+                    <li>E2E Testing &amp; CI/CD: Moved our UI regression suite from Cypress to Playwright (65 new specs, mocked APIs, fixtures), set up GitHub Actions and Vercel preview deployments, and configured one React codebase to ship three products.</li>
+                    <li>Real-time &amp; Maps: Connected WebSocket presence channels (Laravel Echo/Reverb) to live worker location and incident alerts, and built Mapbox tools for journey routes, site boundaries and incident locations.</li>
+                    <li>AI-Agent Delivery: Built an API-connected timesheet frontend by splitting work across AI implementation agents, reviewing and integrating their output, and checking every page with Playwright.</li>
+                    <li>Reusable UI: Built shared components (headless select, collapsible filters) that replaced duplicated layouts across modules and made dense screens easier to use.</li>
+                </ul>
+            </>
+        ),
+        content: (
+            <div className="h-full w-full flex flex-col justify-center gap-5 p-8 bg-gradient-to-br from-slate-950 to-indigo-950 text-white">
+                <p className="text-xs uppercase tracking-[0.2em] text-purple">Workplace safety &amp; operations</p>
+                <p className="text-3xl font-bold">Im&apos;enSe</p>
+                <p className="text-lg">React · TypeScript · Playwright</p>
+                <p className="text-sm text-slate-300">Real-time workflows. Shared UI. Tested delivery.</p>
+                <p className="text-xs text-slate-400">Contribution summary — no client screenshots.</p>
+            </div>
+        ),
+    },
+    {
         title: "Junior-Prep",
         description: (
             <>

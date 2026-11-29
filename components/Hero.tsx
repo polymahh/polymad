@@ -62,12 +62,12 @@ function Hero() {
                      *  change md:text-6xl, add more responsive code
                      */}
                     <TextGenerateEffect
-                        words="Innovative User Experiences for the Modern Web."
+                        words="Product Experiences, Tested and Shipped."
                         className="text-center text-4xl md:text-5xl "
                     />
 
                     <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg ">
-                        Hi! I&apos;m Othmane a Frontend Developer 👨‍💻 based in Morocco.
+                        Hi! I&apos;m Othmane, a Product Engineer 👨‍💻 based in Morocco. I build React features end to end and back them with E2E tests and CI.
                     </p>
                     <a href="/othmane_elkantaoui_2024_8.pdf" download>
                         <MagicButton

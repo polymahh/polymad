@@ -16,10 +16,10 @@ const Footer = () => {
 
             <div className="flex flex-col items-center">
                 <h1 className="heading lg:max-w-[45vw]">
-                    Othmane Elkantaoui <span className="text-purple">Frontend</span> Developer
+                    Othmane Elkantaoui <span className="text-purple">Product</span> Engineer
                 </h1>
                 <p className="text-white-200 md:mt-10 my-5 text-center">
-                    Have a project in mind? or Looking for a skilled frontend developer?
+                    Have a project in mind? Looking for a Product Engineer who builds and tests end to end?
                 </p>
                 <a href="mailto:otman.elkantaoui@gmail.com">
                     <MagicButton title="Contact me today!" icon={<FaLocationArrow />} position="right" />
