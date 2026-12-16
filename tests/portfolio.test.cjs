@@ -26,8 +26,8 @@ test('footer and metadata match the Product Engineer positioning', () => {
 });
 test('six T4 cards render with truthful status, optional links and preserved older projects', () => {
   const data = load('data/index.ts');
-  assert.deepEqual(data.projects.slice(0, 6).map(p => p.title), ['SpreadSheetGym', 'Cursed Alarm v2', 'PolyClips V2', 'Qahwa contributions', 'Content Factory contributions', 'Upvote Chat']);
-  assert.equal(data.projects.length, 10);
+  assert.deepEqual(data.projects.slice(0, 5).map(p => p.title), ['Qahwa', 'Cursed Alarm', 'SpreadSheetGym', 'PolyClips', 'Upvote Chat']);
+  assert.equal(data.projects.length, 8);
   const { RecentProjects } = load('components/RecentProjects.tsx', {
     '@/data': data, '@/lib/utils': { cn: (...args) => args.join(' ') },
     './icons': { Icons: {} }, 'next/image': { default: ({src, alt}) => React.createElement('img', {src, alt}) },
@@ -36,12 +36,12 @@ test('six T4 cards render with truthful status, optional links and preserved old
   const html = renderToStaticMarkup(React.createElement(RecentProjects));
   assert.match(html, /Closed testing/);
   assert.match(html, /Local-first prototype/);
-  assert.match(html, /Team contribution/);
+  assert.match(html, /Currently building/);
   assert.match(html, /Twitch prototype/);
   assert.doesNotMatch(html, /href="(?:#|undefined|null)"/);
   assert.match(html, /https:\/\/spreadsheetgym.com/);
   assert.match(html, /https:\/\/cursedalarm.polymad.dev/);
-  assert.equal((html.match(/No public demo/g) || []).length, 4);
+  assert.equal((html.match(/No public demo/g) || []).length, 1);
 });
 test('Imense is the newest experience with evidence-bounded copy and no client screenshots', () => {
   const { default: Experience } = load('components/Experience.tsx', {
@@ -66,5 +66,5 @@ test('hero renders the approved Product Engineer positioning', () => {
   const html = renderToStaticMarkup(React.createElement(Hero));
   assert.match(html, /Product Experiences, Tested and Shipped\./);
   assert.match(html, /Product Engineer/);
-  assert.match(html, /E2E tests and CI/);
+  assert.match(html, /ship them across web, mobile and backend/);
 });

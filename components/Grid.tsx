@@ -23,30 +23,31 @@ const Grid = () => {
                 >
                     <div className={`h-full relative `}>
                         <Image
-                            src="/junior-prep.webp"
-                            alt="/b1.svg"
+                            src="/qahwa.webp"
+                            alt=""
                             fill
                             className="object-cover object-top scale-150  w-full h-full blur-sm opacity-30 brightness-50"
                         />
                         <div className="aspect-[4/3] w-[80%] left-[50%] translate-x-[-50%] top-[40%] lg:top-[65%] absolute">
                             <Image
-                                src="/jp-dashboard.webp.png"
-                                alt="junior prep"
+                                src="/qahwa.webp"
+                                alt="Qahwa virtual café"
                                 fill
                                 className="object-cover object-left  w-full h-full"
                             />
                         </div>
 
                         <a
-                            href="https://junior-prep.com"
+                            href="https://joinqahwa.com/"
                             target="_blank"
+                            rel="noopener noreferrer"
                             className="group-hover/bento:translate-x-2 transition duration-200 relative md:h-full min-h-40 flex flex-col px-5 p-5 lg:p-10 justify-center md:justify-start lg:justify-center"
                         >
                             <div className="font-sans font-extralight md:max-w-32  md:text-base text-sm text-foreground z-10 whitespace-nowrap">
                                 🚧 What are you working on?
                             </div>
                             <div className={`font-sans text-xl md:text-3xl max-w-96 font-bold z-10`}>
-                                Currently building an open source project
+                                Currently building Qahwa, a virtual Moroccan café
                             </div>
                         </a>
                     </div>
