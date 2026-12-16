@@ -43,7 +43,7 @@ function Hero() {
             <div className="flex justify-center relative my-20 z-10">
                 <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[50vw] flex flex-col items-center justify-center">
                     <Link
-                        href="https://junior-prep.com"
+                        href="https://junior-prep.polymad.dev/home"
                         target="_blank"
                         className="text-xs sm:text-sm text-center text-blue-100  bg-fuchsia-700 whitespace-nowrap px-2 sm:px-4 py-1 rounded-full"
                         onClick={() => {
@@ -62,12 +62,12 @@ function Hero() {
                      *  change md:text-6xl, add more responsive code
                      */}
                     <TextGenerateEffect
-                        words="Innovative User Experiences for the Modern Web."
+                        words="Product Experiences, Tested and Shipped."
                         className="text-center text-4xl md:text-5xl "
                     />
 
                     <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg ">
-                        Hi! I&apos;m Othmane a Frontend Developer 👨‍💻 based in Morocco.
+                        Hi! I&apos;m Othmane, a Product Engineer 👨‍💻 based in Morocco. I build products end to end and ship them across web, mobile and backend.
                     </p>
                     <a href="/othmane_elkantaoui_2024_8.pdf" download>
                         <MagicButton
